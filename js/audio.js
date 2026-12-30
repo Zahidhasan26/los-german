@@ -8,6 +8,7 @@ export function loadIndex() { return indexP ||= fetch(new URL('index.json', base
 const pack = f => { if (!packs.has(f)) packs.set(f, fetch(new URL(f, base)).then(r => { if (!r.ok) throw new Error(f); return r.blob(); }).catch(e => { packs.delete(f); throw e; })); return packs.get(f); };
 export const packFiles = async () => { await loadIndex(); return index ? index.files : []; };
 const clip = (lang, text) => index && (index[lang][text] || (lang === 'de' && low[text.toLowerCase()])); // a single word is found in any spelling of its first letter
+export const byPerson = text => !!(clip('de', text) || [])[3]; // recorded by a real speaker, not a computer voice
 export const has = (lang, text) => !!clip(lang, text);
 export function stop() { run++; el.pause(); try { speechSynthesis.cancel(); } catch {} if (finish) { finish(); finish = null; } }
 async function one(text, lang, my) {
