@@ -11,6 +11,7 @@ export const best = part => S.exam.filter(e => e.part === part).at(-1);
 export const total = () => { const r = ORDER.map(best); return r.every(Boolean) ? Math.min(100, Math.round(r.reduce((s, e) => s + e.score, 0) * 100 / 60)) : null; };
 let E = null, timer = 0;
 export const inExam = () => !!E;
+export const running = () => !!E && !E.done; // no word help during the exam
 export function leaveExam() { clearInterval(timer); E = null; stop(); }
 export function startExam(part, all) {
   leaveExam(); E = { part, all, a: {}, played: {}, end: Date.now() + X.minutes[part] * 6e4, done: false, rate: {}, text: '', form: {} };
@@ -20,7 +21,7 @@ function tick() { const e = $('#clock'); if (!E || E.done || !e) return; const s
 const head = () => `<div class="top"><button class="ib" data-act="examquit" aria-label="${t('Leave exam', 'পরীক্ষা থেকে বের হন')}">${ic('close', 24)}</button><h1 class="grow" style="font-size:24px" tabindex="-1">${t(...PARTS[E.part])} <span class="mut" lang="de" style="font-size:16px">${PARTS[E.part][2]}</span></h1>${E.done ? '' : `<span class="b" id="clock" role="timer"></span>`}</div>`;
 function choice(id, opts, right, why) {
   const a = E.a[id];
-  return `<div class="opts">${opts.map(([v, h]) => `<button class="opt ${E.done ? (v === right ? 'ok' : v === a ? 'no' : '') : a === v ? 'sel' : ''}" ${E.done ? 'disabled' : ''} aria-pressed="${a === v}" data-act="exampick" data-id="${id}" data-v="${v}"><span>${h}</span></button>`).join('')}</div>${E.done ? `<p class="sm">${ic(a === right ? 'check' : 'close', 16)} ${help({ en: why.split('|')[0], bn: why.split('|')[1] })}</p>` : ''}`;
+  return `<div class="opts">${opts.map(([v, h]) => `<button class="opt ${E.done ? (v === right ? 'ok' : v === a ? 'no' : '') : a === v ? 'sel' : ''}" ${E.done ? 'aria-disabled="true"' : ''} aria-pressed="${a === v}" data-act="exampick" data-id="${id}" data-v="${v}"><span>${h}</span></button>`).join('')}</div>${E.done ? `<p class="sm">${ic(a === right ? 'check' : 'close', 16)} ${help({ en: why.split('|')[0], bn: why.split('|')[1] })}</p>` : ''}`;
 }
 const rf = [['1', de('Richtig')], ['0', de('Falsch')]];
 const abc = o => o.map((x, i) => [String(i), `<b>${'abc'[i]})</b> <span lang="de" style="white-space:pre-line">${esc(x)}</span>`]);

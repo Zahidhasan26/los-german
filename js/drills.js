@@ -75,6 +75,9 @@ export function play({ steps, title, exit, finish }) {
 }
 export const leave = () => { P = null; stop(); };
 export const active = () => !!P;
+// While a question is open, a tapped word is only spoken: its meaning or article could give the answer away.
+export const open = () => !!P && !P.st.done && !['intro', 'tip', 'turn', 'speak', 'read'].includes(cur().type);
+export const answered = () => !!P && P.st.done;
 const cur = () => P.steps[P.i];
 const canSay = () => S.set.auto;
 function frame(body, foot = '') {
@@ -165,7 +168,7 @@ export const drillActs = {
   checktype() { const i = $('#ans'); if (!P || P.st.done || !i.value.trim()) return i && i.focus(); const w = cur().w, r = checkType(i.value, w.full); i.readOnly = true;
     const noArt = !r && w.art && checkType(i.value, w.de);
     answer(r > 0, r === 1 ? 'Watch the capital letters and ä, ö, ü, ß.' : noArt ? 'Right word, but the article is missing.' : `${w.full} = ${w.en}`, r === 1 ? 'বড় হাতের অক্ষর ও ä, ö, ü, ß খেয়াল করুন।' : noArt ? 'শব্দ ঠিক, কিন্তু আর্টিকেল নেই।' : `${w.full} = ${w.bn}`, w.full, r === 1 ? t('Almost perfect!', 'প্রায় নিখুঁত!') : ''); },
-  tile(b) { if (P.st.done) return; P.st.picks.push(+b.dataset.i); tileView(cur()); },
+  tile(b) { if (P.st.done) return; const i = +b.dataset.i; P.st.picks.push(i); tileView(cur()); say(cur().s.chunks[i].t); },
   untile(b) { if (P.st.done || P.st.picks[+b.dataset.i] === undefined) return; P.st.picks.splice(+b.dataset.i, 1); tileView(cur()); },
   checktile() { const e = cur(), c = e.s.chunks, txt = P.st.picks.map(i => c[i].t).join(' '), full = txt[0].toUpperCase() + txt.slice(1) + e.s.end, ok = full === e.s.text || e.s.alt.includes(full);
     const vi = c.findIndex(x => x.verb), first = c[P.st.picks[vi]];
@@ -192,7 +195,7 @@ export let reading = null;
 export function readerHtml(s, kind) {
   reading = s;
   return `<h1 lang="de" tabindex="-1">${esc(s.title)}</h1>${s.en ? `<p class="mut">${help(s)}</p>` : ''}<div class="col g6"><b class="sm">${t('Subtitles', 'সাবটাইটেল')}</b>${subToggles()}</div><div class="col g6"><b class="sm">${t('Listen to the whole story', 'পুরো গল্প শুনুন')}</b><div class="row wrap g6"><button class="btn gh sml" data-act="playall" data-lang="de">${ic('play', 18)}${t('German', 'জার্মান')}</button><button class="btn gh sml" data-act="playall" data-lang="en">${ic('play', 18)}${t('English', 'ইংরেজি')}</button><button class="btn gh sml" data-act="playall" data-lang="bn">${ic('play', 18)}${t('Bangla', 'বাংলা')}</button><button class="btn gh sml" data-act="stopall">${ic('stop', 18)}${t('Stop', 'থামান')}</button></div></div>
-  <p class="mut sm">${t('Tap a word to see its meaning.', 'অর্থ দেখতে যেকোনো শব্দে চাপ দিন।')}</p><div class="card" style="padding:10px 6px">${s.lines.map((l, i) => `<div class="line" data-line="${i}"><div class="grow"><div class="de" lang="de">${tokens(l.de)}</div>${subs(l)}</div>${snd(l.de)}</div>`).join('')}</div>`;
+  <p class="mut sm">${t('Tap a word to hear it and see its meaning.', 'শুনতে ও অর্থ দেখতে যেকোনো শব্দে চাপ দিন।')}</p><div class="card" style="padding:10px 6px">${s.lines.map((l, i) => `<div class="line" data-line="${i}"><div class="grow"><div class="de" lang="de">${tokens(l.de)}</div>${subs(l)}</div>${snd(l.de)}</div>`).join('')}</div>`;
 }
 const tokens = s => s.split(/([A-Za-zÄÖÜäöüßé]+(?:-[A-Za-zÄÖÜäöüßé]+)*)/).map((p, i) => i % 2 ? `<span class="tok" role="button" tabindex="0" data-tok="${esc(p)}">${p}</span>` : esc(p)).join('');
 export function playAll(lang) { sequence(reading.lines.map(l => [l[lang], lang]), i => { document.querySelectorAll('.line').forEach(x => x.classList.toggle('on', +x.dataset.line === i)); const l = document.querySelector('.line.on'); if (l) l.scrollIntoView({ block: 'nearest' }); }); }

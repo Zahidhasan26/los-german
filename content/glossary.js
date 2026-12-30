@@ -127,4 +127,200 @@ Deutsch|German|জার্মান ভাষা
 Englisch|English|ইংরেজি ভাষা
 Gartenstraße|a street name|একটি রাস্তার নাম
 Berlin,Leipzig,Hamburg,München|a city in Germany|জার্মানির একটি শহর
-Amir,Jana,Saidi,Mia,Tom,Paul,Lena,Karim,Jan,Eva,Lisa,Anna,Nora,Noras,Roth,Yilmaz,Ben,Clara,Sami,Samir,Rahim,Rahims,Susanne,Peter,Olena|a name|একটি নাম`;
+Amir,Jana,Saidi,Mia,Tom,Paul,Lena,Karim,Jan,Eva,Lisa,Anna,Nora,Noras,Roth,Yilmaz,Ben,Clara,Sami,Samir,Rahim,Rahims,Susanne,Peter,Olena,Sara,Emma,Jonas,Ali,Weber,Maria,Amina,Brandt,Kaya,Kern,Huber,Haddad,Wolf,Tim,Toms,Lenas|a name|একটি নাম
+genau|exactly|ঠিক তাই
+super|great|দারুণ
+Viertel|quarter|পোয়া, চতুর্থাংশ
+vor|before, in front of|আগে, সামনে
+dein,deine,deinen|your (informal)|তোমার
+Ecke|corner|কোনা, মোড়
+dauert|lasts, takes (time)|সময় লাগে
+zweiten|second|দ্বিতীয়
+kannst|you can (du)|তুমি পারো
+mir|me, to me|আমাকে
+bequem|comfortable|আরামদায়ক
+offen|open|খোলা
+hoch|high|উঁচু
+nimm|take! (du)|নাও
+nimmst|you take (du)|তুমি নাও
+soll|should, am supposed to|উচিত, করার কথা
+sollst|you should (du)|তোমার উচিত
+sollen|should (wir, sie, Sie)|উচিত
+ans|to the, up to the (an + das)|-এর কাছে (an + das)
+spazieren|to stroll, walk|হাঁটতে বেড়ানো
+einfach|simple; one-way|সহজ; একমুখী
+hin|there, to that place|সেদিকে
+zurück|back|ফিরে
+nächste|next|পরবর্তী
+direkt|directly|সরাসরি
+dich|you (informal, object)|তোমাকে
+füllen|to fill|ভরা
+fehlt|is missing|নেই, অনুপস্থিত
+man|one, people|মানুষ, যে কেউ
+parken|to park|গাড়ি রাখা
+will|want, wants|চাই, চায়
+willst|you want (du)|তুমি চাও
+wollen|to want|চাওয়া
+wollt|you want (ihr)|তোমরা চাও
+dürfen|to be allowed to|অনুমতি থাকা
+darf|may, am allowed to|অনুমতি আছে
+darfst|you may (du)|তোমার অনুমতি আছে
+werden|to become|হওয়া
+sitzen|to sit|বসে থাকা
+hallo|hello|হ্যালো
+freut|pleases (Freut mich: nice to meet you)|আনন্দ দেয় (Freut mich: পরিচিত হয়ে ভালো লাগল)
+mich|me|আমাকে
+welche,welcher,welches,welchen|which|কোন
+sprichst|you speak (du)|তুমি কথা বলো
+bis|until|পর্যন্ত
+bald|soon|শীঘ্রই
+tschüss|bye|বিদায়
+Doktor,Dr|doctor|ডাক্তার
+passt|fits, suits|মানায়, ঠিক হয়
+Dank|thanks|ধন্যবাদ
+Wiederhören|goodbye (on the phone)|বিদায় (ফোনে)
+Wiedersehen|goodbye|বিদায়
+Köchin|cook (female)|রাঁধুনি (নারী)
+möchtest|you would like (du)|তুমি চাও
+stehst|you stand (du)|তুমি দাঁড়াও
+stehe|I stand|আমি দাঁড়াই
+siehst|you see (du)|তুমি দেখো
+sieht|sees|দেখে
+fern|with „sehen“: to watch TV|„sehen“-এর সঙ্গে: টিভি দেখা
+erste,ersten|first|প্রথম
+dritten|third|তৃতীয়
+letzte|last|শেষ
+leise|quiet|আস্তে, নিচু স্বরে
+Schuhen|shoes|জুতা
+Hausverwaltung|building management|বাড়ি ব্যবস্থাপনা অফিস
+dick|thick, fat|মোটা
+raus|out|বাইরে
+wen|whom|কাকে
+hatten|had|ছিল
+gemacht|done, made|করা হয়েছে
+gekocht|cooked|রান্না করা হয়েছে
+gearbeitet|worked|কাজ করা হয়েছে
+geschrieben|written|লেখা হয়েছে
+gekauft|bought|কেনা হয়েছে
+abgeholt|picked up|তুলে আনা হয়েছে
+ausgefüllt|filled in|পূরণ করা হয়েছে
+seid|you are (ihr)|তোমরা হও
+ihn|him, it|তাকে, ওটাকে
+rufe|I call|আমি ডাকি
+ruf|call! (du)|ডাকো
+dir|you, to you (informal)|তোমাকে
+Ihnen|you, to you (formal)|আপনাকে
+einmal|once|একবার
+trägt|wears, carries|পরে, বহন করে
+seit|since, for|থেকে, ধরে
+morgens|in the mornings|সকালে
+abends|in the evenings|সন্ধ্যায়
+diesen|this|এই
+salzig|salty|নোনতা
+schläfst|you sleep (du)|তুমি ঘুমাও
+tust|you do (du)|তুমি করো
+Zentrum|centre|কেন্দ্র
+uns|us|আমাদের
+Marktplatz|market square|বাজার চত্বর
+hole|I fetch|আমি আনি
+ab|from; off|থেকে; বিচ্ছিন্ন
+Jahren|years|বছর
+Appetit|appetite (Guten Appetit!: enjoy your meal)|ক্ষুধা (Guten Appetit!: খাবার উপভোগ করুন)
+stimmt|that’s right|ঠিক আছে
+so|so, like this|এমন, এত
+Spaß|fun|মজা
+starke|strong|তীব্র, শক্তিশালী
+scheinst,scheinen|shine|আলো দেওয়া
+dabei|with (me, you); there|সঙ্গে
+unterschreiben|to sign|স্বাক্ষর করা
+Cent|cent|সেন্ট
+Besserung|recovery (Gute Besserung!: get well soon)|আরোগ্য (Gute Besserung!: তাড়াতাড়ি সুস্থ হও)
+doch|yes (against a no); but|হ্যাঁ তো; কিন্তু
+lege|I lay, put|আমি রাখি
+hängt|hangs|ঝুলছে
+Wortschatz|vocabulary|শব্দভাণ্ডার
+Grammatik|grammar|ব্যাকরণ
+Verben|verbs|ক্রিয়াপদ
+Präsens|present tense|বর্তমান কাল
+Perfekt|perfect tense|পুরাঘটিত কাল
+Konjugation|verb forms|ক্রিয়ার রূপ
+Lektion|lesson|পাঠ
+Präpositionen|prepositions|পদান্বয়ী অব্যয়
+Nominativ|nominative (subject)|কর্তৃকারক
+Akkusativ|accusative (object)|কর্মকারক
+Kommunikation|communication|যোগাযোগ
+trennbare|separable|বিচ্ছেদযোগ্য
+Freunden|friends|বন্ধুরা
+Vokalwechsel|vowel change|স্বরবর্ণ পরিবর্তন
+Modalverben|modal verbs|সহায়ক ক্রিয়া
+ziehe|I pull; I move|আমি টানি
+Singular|singular|একবচন
+Plural|plural|বহুবচন
+beim|at the (bei + dem)|-এর কাছে (bei + dem)
+Gesundheit|health|স্বাস্থ্য
+Imperativ|command form|আদেশসূচক রূপ
+fit|fit|সুস্থ-সবল
+Jahreszeiten|seasons|ঋতু
+Aussagesätze|statements|বিবৃতিমূলক বাক্য
+Verkehr|traffic|যানবাহন
+Ort|place|স্থান
+Deutschkurs|German course|জার্মান কোর্স
+Deutschkurse|German courses|জার্মান কোর্সগুলো
+Fest|party, festival|উৎসব
+beiden|both|দুজন, উভয়
+ach|oh|আহ
+lieber|rather; dear|বরং; প্রিয়
+Achtung|attention|সাবধান, মনোযোগ দিন
+unser,unsere|our|আমাদের
+Information|information|তথ্য
+nun|now|এখন
+sondern|but rather|বরং
+Papa|dad|বাবা
+Nummer|number|নম্বর
+mitbringen|to bring along|সঙ্গে আনা
+Getränke|drinks|পানীয়
+Grüße,Grüßen|greetings, regards|শুভেচ্ছা
+geehrter|dear (formal letter)|মান্যবর
+Heizung|heating|ঘর গরমের ব্যবস্থা
+freundlichen|friendly, kind|আন্তরিক
+Vormittag|morning (before noon)|সকাল (দুপুরের আগে)
+Zimmern|rooms|ঘরগুলো
+Sprachschule|language school|ভাষা স্কুল
+Mo|Monday (short)|সোম
+Di|Tuesday (short)|মঙ্গল
+Do|Thursday (short)|বৃহস্পতি
+Fr|Friday (short)|শুক্র
+Sa|Saturday (short)|শনি
+Mond|moon|চাঁদ
+Uhrzeit|time of day|সময়
+durch|through|মধ্য দিয়ে
+Europa|Europe|ইউরোপ
+Tickets|tickets|টিকিট
+online|online|অনলাইন
+reparieren|to repair|মেরামত করা
+Computerspiele|computer games|কম্পিউটার গেম
+Gasthaus|inn, restaurant|সরাইখানা, রেস্তোরাঁ
+täglich|daily|প্রতিদিন
+Arztpraxis|doctor’s practice|ডাক্তারের চেম্বার
+Museum|museum|জাদুঘর
+fotografieren|to take photos|ছবি তোলা
+Raum|room|কক্ষ
+Anmeldung|registration|নিবন্ধন
+Wohnort|place of residence|বসবাসের স্থান
+Zahl|number|সংখ্যা
+Kurszeit|course time|কোর্সের সময়
+Moment|moment|মুহূর্ত
+Schweiz|Switzerland|সুইজারল্যান্ড
+Österreich|Austria|অস্ট্রিয়া
+Spanien|Spain|স্পেন
+Tunesien|Tunisia|তিউনিসিয়া
+Köln|Cologne (city)|কোলন (শহর)
+Wien|Vienna (city)|ভিয়েনা (শহর)
+Rom|Rome (city)|রোম (শহর)
+drei|three|তিন
+vier|four|চার
+fünf|five|পাঁচ
+achtundzwanzig|twenty-eight|আটাশ
+dreißig|thirty|ত্রিশ
+fünfzig|fifty|পঞ্চাশ
+`;

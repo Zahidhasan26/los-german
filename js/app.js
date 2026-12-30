@@ -6,6 +6,7 @@ import { esc, t, n, bn, ic, shape, logo, wordHtml, subs, help, snd, voices3, sub
 import { say, stop, loadIndex, packFiles, Recognition } from './audio.js';
 import * as D from './drills.js';
 import { tokenGloss } from './gloss.js';
+import { tapWords } from './tap.js';
 import * as EX from './examview.js';
 import * as PDF from './pdfview.js';
 const $ = s => document.querySelector(s), view = $('#view');
@@ -94,7 +95,7 @@ const R = {
     view.innerHTML = `${back('words', t('Words', 'শব্দ'))}${T1(t('Letters, sounds, numbers', 'অক্ষর, উচ্চারণ, সংখ্যা'), t('Tap to listen, then say it out loud.', 'চাপ দিয়ে শুনুন, তারপর জোরে বলুন।'))}
     <section class="col"><h2>${t('First phrases', 'প্রথম বাক্যাংশ')}</h2><div class="card list" style="padding:4px 18px">${rows(B.phrases).map(([d, en, b]) => `<div class="row sp" style="padding:8px 0"><div><b lang="de">${esc(d)}</b>${subs({ en, bn: b })}</div>${snd(d)}</div>`).join('')}</div></section>
     <section class="col"><h2>${t('The alphabet', 'বর্ণমালা')}</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px">${rows(B.letters).map(([a, s]) => `<button class="card c" style="padding:10px 4px" data-say="${a}" data-lang="de" lang="de"><b style="font-size:24px;display:block">${a}</b><span class="mut sm">${s}</span></button>`).join('')}</div></section>
-    <section class="col"><h2>${t('How letters sound', 'কীভাবে উচ্চারণ হয়')}</h2><div class="card list" style="padding:4px 18px">${rows(B.sounds).map(([a, en, b, x]) => `<div style="padding:10px 0"><p><b lang="de" style="font-size:18px">${bn() ? esc(a).replace('at the start', 'শুরুতে').replace('at the end', 'শেষে').replace('after', 'পরে:').replace('before a vowel', 'স্বরবর্ণের আগে') : esc(a)}</b> <span class="mut">${help({ en, bn: b })}</span></p><div class="row wrap g6">${x.split(', ').map(w => `<button class="btn gh sml" data-say="${w}" data-lang="de" lang="de">${ic('sound', 16)}${w}</button>`).join('')}</div></div>`).join('')}</div></section>
+    <section class="col"><h2>${t('How letters sound', 'কীভাবে উচ্চারণ হয়')}</h2><div class="card list" style="padding:4px 18px">${rows(B.sounds).map(([a, en, b, x]) => `<div style="padding:10px 0"><p><b lang="de" data-notap style="font-size:18px">${bn() ? esc(a).replace('at the start', 'শুরুতে').replace('at the end', 'শেষে').replace('after', 'পরে:').replace('before a vowel', 'স্বরবর্ণের আগে') : esc(a)}</b> <span class="mut">${help({ en, bn: b })}</span></p><div class="row wrap g6">${x.split(', ').map(w => `<button class="btn gh sml" data-say="${w}" data-lang="de" lang="de">${ic('sound', 16)}${w}</button>`).join('')}</div></div>`).join('')}</div></section>
     <section class="col"><h2>${t('Numbers', 'সংখ্যা')}</h2><p>${t(...B.numberTip)}</p><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px">${rows(B.numbers).map(([a, w]) => `<button class="card row" style="padding:10px 14px" data-say="${w}" data-lang="de" lang="de"><b style="font-size:20px;min-width:34px">${a}</b><span>${w}</span></button>`).join('')}</div></section>`;
   },
   review() { const q = due().filter(k => wordById[k]).slice(0, 20); if (!q.length) return go('words'); rev = { q, i: 0, show: false, n: q.length }; document.body.classList.add('focus'); card(); },
@@ -123,9 +124,9 @@ const R = {
     view.innerHTML = `${T1(t('Progress and settings', 'অগ্রগতি ও সেটিংস'))}<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">${st(`${n(ls)}/${n(84)}`, t('A1 lessons done', 'A1 পাঠ শেষ'))}${st(n(c.length), t('words started', 'শব্দ শুরু'))}${st(n(c.filter(x => x.i >= 7).length), t('words you know well', 'শব্দ ভালো জানেন'))}${st(n(dn), t('days practised', 'দিন অনুশীলন'))}</div>
     <a class="card row lift" href="#mistakes" style="text-decoration:none"><span class="grow"><b style="display:block">${t('Your mistakes', 'আপনার ভুলগুলো')}</b><span class="mut sm">${t(`${ms} to fix`, `${n(ms)}টি ঠিক করতে হবে`)}</span></span>${ic('next', 20)}</a>
     <section class="col"><h2>${t('Settings', 'সেটিংস')}</h2><div class="card col g20">${setForm()}<div class="col g6"><b>${t('Subtitles and voice', 'সাবটাইটেল ও কণ্ঠ')}</b>${subToggles().replace(/<button/g, '<button style="background-image:none"')}</div><label class="chk" style="padding:0"><input type="checkbox" id="auto" ${S.set.auto ? 'checked' : ''}><span>${t('Play German words by themselves', 'জার্মান শব্দ নিজে নিজে বাজবে')}</span></label></div></section>
-    <section class="col"><h2>${t('Use without internet', 'ইন্টারনেট ছাড়া ব্যবহার')}</h2><p class="mut">${t('Download all voices once (about 24 MB). Then the app works offline.', 'সব কণ্ঠ একবার ডাউনলোড করুন (প্রায় ২৪ MB)। তারপর অ্যাপটি অফলাইনেও চলবে।')}</p><button class="btn gh" style="align-self:flex-start" data-act="offline">${t('Download voices', 'কণ্ঠ ডাউনলোড করুন')}</button></section>
+    <section class="col"><h2>${t('Use without internet', 'ইন্টারনেট ছাড়া ব্যবহার')}</h2><p class="mut">${t('Download all voices once (about 29 MB). Then the app works offline.', 'সব কণ্ঠ একবার ডাউনলোড করুন (প্রায় ২৯ MB)। তারপর অ্যাপটি অফলাইনেও চলবে।')}</p><button class="btn gh" style="align-self:flex-start" data-act="offline">${t('Download voices', 'কণ্ঠ ডাউনলোড করুন')}</button></section>
     <section class="col"><h2>${t('Backup', 'ব্যাকআপ')}</h2><p class="mut">${t('Your progress is saved only in this browser. Save a backup file to keep it safe or move it to another device.', 'আপনার অগ্রগতি শুধু এই ব্রাউজারে থাকে। নিরাপদে রাখতে বা অন্য ডিভাইসে নিতে ব্যাকআপ ফাইল সংরক্ষণ করুন।')}</p><div class="row wrap"><button class="btn gh sml" data-act="export">${t('Save backup', 'ব্যাকআপ সংরক্ষণ')}</button><label class="btn gh sml" style="cursor:pointer">${t('Load backup', 'ব্যাকআপ আনুন')}<input id="imp" class="vh" type="file" accept=".json,application/json"></label><button class="btn gh sml" data-act="reset">${t('Delete my progress', 'অগ্রগতি মুছুন')}</button></div><div id="resetbox"></div></section>
-    <p class="mut sm">${t('The voices are computer voices, and the Bangla text was written by AI. If something sounds or reads wrong, please tell us.', 'কণ্ঠগুলো কম্পিউটারের তৈরি, আর বাংলা লেখা AI দিয়ে করা। কিছু ভুল মনে হলে জানান।')}</p>`;
+    <p>${t('Tip: tap any German word in the app to hear it. Outside of open questions you also see its meaning.', 'টিপ: অ্যাপের যেকোনো জার্মান শব্দে চাপ দিলে সেটি শোনা যাবে। প্রশ্ন চলার সময় ছাড়া অর্থও দেখা যাবে।')}</p><p class="mut sm">${t('The voices are computer voices, and the Bangla text was written by AI. If something sounds or reads wrong, please tell us.', 'কণ্ঠগুলো কম্পিউটারের তৈরি, আর বাংলা লেখা AI দিয়ে করা। কিছু ভুল মনে হলে জানান।')}</p>`;
   },
   setup() { document.body.classList.add('focus'); const B2 = (l, h, s) => `<button class="opt" data-act="lang" data-l="${l}" aria-pressed="${S.set.lang === l}" style="${S.set.lang === l ? 'box-shadow:0 0 0 2px var(--ink)' : ''}"><span lang="${l}"><b style="font-size:20px;display:block">${h}</b><span class="mut sm" style="font-weight:400">${s}</span></span></button>`;
     view.innerHTML = `<div class="hero">${logo}<div class="row sp"><h1 tabindex="-1" class="grow">${S.set.lang ? t('Learn German, step by step', 'ধাপে ধাপে জার্মান শিখুন') : 'Los! Learn German <span lang="bn">জার্মান শিখুন</span>'}</h1>${art(1)}</div></div><div class="col"><h2>${S.set.lang ? t('Language for explanations', 'ব্যাখ্যার ভাষা') : 'Explain things in … <span lang="bn">ব্যাখ্যার ভাষা</span>'}</h2><div class="opts">${B2('bn', 'বাংলা', 'ব্যাখ্যা ও মেনু বাংলায়')}${B2('en', 'English', 'Explanations and menus in English')}</div></div>${S.set.lang ? `<div class="card col g20">${setForm(true)}</div><button class="btn" data-act="begin">${t('Start learning', 'শেখা শুরু করুন')} ${ic('next', 20)}</button>` : ''}`; }
@@ -156,9 +157,9 @@ function route() {
 let booted = false;
 const repaint = () => { const y = scrollY; route(); window.scrollTo(0, y); };
 function closeSheet() { $('#sheet').classList.remove('show'); document.querySelectorAll('.tok.on').forEach(x => x.classList.remove('on')); }
-function gloss(b) { const g = tokenGloss(b.dataset.tok); if (!g) return; closeSheet(); b.classList.add('on');
+function gloss(b) { closeSheet(); b.classList.add('on'); const g = tokenGloss(b.dataset.tok); say(b.dataset.tok); if (D.open() || !g) return void setTimeout(() => b.classList.remove('on'), 1200);
   $('#sheet').innerHTML = `<div class="row"><div class="grow"><b lang="de" style="font-size:20px">${g.art ? `<span class="shape w">${shape(g.art, 14)}${esc(g.de)}</span>` : esc(g.de)}</b><p>${bn() ? `<span lang="bn">${esc(g.bn)}</span> · <span lang="en">${esc(g.en)}</span>` : `<span lang="en">${esc(g.en)}</span> · <span lang="bn">${esc(g.bn)}</span>`}</p></div>${g.id && !S.cards[g.id] ? `<button class="btn gh sml" style="color:#fff;box-shadow:inset 0 0 0 1.5px #fff" data-act="keep" data-id="${g.id}">${t('Save word', 'শব্দ রাখুন')}</button>` : ''}<button class="ib" data-act="sheetx" aria-label="${t('Close', 'বন্ধ করুন')}">${ic('close', 20)}</button></div>`;
-  $('#sheet').classList.add('show'); say(b.dataset.tok); }
+  $('#sheet').classList.add('show'); }
 const acts = {
   ...D.drillActs, ...EX.examActs, ...PDF.pdfActs,
   sub(b) { S.set[b.dataset.k] = !S.set[b.dataset.k]; save(); if (D.active()) { b.setAttribute('aria-pressed', S.set[b.dataset.k]); D.refresh(); } else repaint(); },
@@ -182,7 +183,8 @@ const acts = {
 let booted2 = !!S.set.lang;
 document.addEventListener('click', e => {
   const s = e.target.closest('[data-say]'); if (s) return void say(s.dataset.say, s.dataset.lang);
-  const k = e.target.closest('[data-tok]'); if (k) return gloss(k);
+  const k = e.target.closest('[data-tok]'), kb = k && k.closest('button'); if (k && (!kb || D.answered() || kb.ariaDisabled === 'true')) return gloss(k);
+  if (!e.target.closest('#sheet')) closeSheet();
   const b = e.target.closest('[data-act]'); if (b && !b.disabled && acts[b.dataset.act]) return void acts[b.dataset.act](b);
   if (e.target.closest('a[href="' + location.hash + '"]')) route();
 });
@@ -196,5 +198,5 @@ document.addEventListener('change', async e => {
   if (i.id === 'imp' && i.files[0]) { const ok = i.files[0].size < 5e6 && importText(await i.files[0].text()); toast(ok ? t('Backup loaded', 'ব্যাকআপ আনা হয়েছে') : t('This is not a backup from this app.', 'এটি এই অ্যাপের ব্যাকআপ নয়।')); if (ok) repaint(); }
 });
 window.addEventListener('hashchange', route);
-route(); loadIndex();
+tapWords(view, EX.running); route(); loadIndex();
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});

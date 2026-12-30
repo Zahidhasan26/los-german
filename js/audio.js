@@ -1,17 +1,18 @@
 // Plays the recorded voices. Each pack is one file with many short recordings; the index says where each one is.
 // If a recording is missing, the device's own voice is used.
 import { S } from './store.js';
-let index = null, indexP = null; const packs = new Map(); const el = new Audio(); let url = '', run = 0, finish = null;
+let low = {}, index = null, indexP = null; const packs = new Map(); const el = new Audio(); let url = '', run = 0, finish = null;
 el.preservesPitch = true;
 const base = new URL('../audio/', import.meta.url);
-export function loadIndex() { return indexP ||= fetch(new URL('index.json', base)).then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => (index = j)).catch(() => { indexP = null; index = null; }); }
+export function loadIndex() { return indexP ||= fetch(new URL('index.json', base)).then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { low = {}; for (const k in j.de) if (k.length > 1 && !k.includes(' ')) low[k.replace(/[.!?]$/, '').toLowerCase()] ??= j.de[k]; return (index = j); }).catch(() => { indexP = null; index = null; }); }
 const pack = f => { if (!packs.has(f)) packs.set(f, fetch(new URL(f, base)).then(r => { if (!r.ok) throw new Error(f); return r.blob(); }).catch(e => { packs.delete(f); throw e; })); return packs.get(f); };
 export const packFiles = async () => { await loadIndex(); return index ? index.files : []; };
-export const has = (lang, text) => !!(index && index[lang][text]);
+const clip = (lang, text) => index && (index[lang][text] || (lang === 'de' && low[text.toLowerCase()])); // a single word is found in any spelling of its first letter
+export const has = (lang, text) => !!clip(lang, text);
 export function stop() { run++; el.pause(); try { speechSynthesis.cancel(); } catch {} if (finish) { finish(); finish = null; } }
 async function one(text, lang, my) {
   await loadIndex(); if (my !== run) return;
-  const c = index && index[lang][text];
+  const c = clip(lang, text);
   if (c) try {
     const b = await pack(index.files[c[0]]); if (my !== run) return;
     if (url) URL.revokeObjectURL(url);
