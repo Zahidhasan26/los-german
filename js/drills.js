@@ -13,7 +13,7 @@ const lessonSub = { wA: ['10 new words', '১০টি নতুন শব্দ
 export const lessonTitle = k => { const l = LESSONS.find(l => l.k === k); return t(l.en, l.bn); };
 export const lessonDesc = k => t(...lessonSub[k]);
 export const doneKey = (u, k) => `u${u}-${k}`;
-export const nextLesson = () => { for (const u of units) for (const l of LESSONS) if (!S.done[doneKey(u.n, l.k)]) return { u, l }; return null; };
+export const nextLesson = () => { const at = units.findIndex(u => u.level === S.set.level); for (const u of units.slice(Math.max(0, at))) for (const l of LESSONS) if (!S.done[doneKey(u.n, l.k)]) return { u, l }; return null; };
 
 const X = {
   intro: w => ({ id: 'in:' + w.id, type: 'intro', w }),
@@ -26,7 +26,7 @@ const X = {
   tip: (u, i) => ({ id: `tip:${u.n}-${i}`, type: 'tip', tip: u.tips[i] }),
   gr: (g, i) => ({ id: `gr:${g.id}-${i}`, type: 'gap', g: g.gaps[i] })
 };
-const hasArt = w => w.art && !w.onlyPlural;
+const hasArt = w => w.art && !w.onlyPlural && !w.twoArt;
 export function wordSteps(words) {
   const out = [];
   for (let i = 0; i < words.length; i += 5) {
@@ -47,7 +47,7 @@ export function lessonSteps(u, k) {
 export const grammarSteps = g => g.gaps.map((_, i) => X.gr(g, i));
 export function fromId(id) {
   const [k, r] = id.split(/:(.*)/), [a, b] = [r?.replace(/-\d+$/, ''), +(r?.match(/\d+$/) || [])[0]];
-  if (['art', 'mean', 'hear', 'type'].includes(k)) return wordById[r] ? X[k](wordById[r]) : null;
+  if (['art', 'mean', 'hear', 'type'].includes(k)) return wordById[r] && (k !== 'art' || hasArt(wordById[r])) ? X[k](wordById[r]) : null;
   if (k === 'gap' || k === 'tile') { const u = units[a - 1]; return u && u[k === 'gap' ? 'gaps' : 'sentences'][b] ? X[k](u, b) : null; }
   if (k === 'gr') { const g = grammar.find(g => g.id === a); return g && g.gaps[b] ? X.gr(g, b) : null; }
   return null;
@@ -198,6 +198,6 @@ export function readerHtml(s, kind) {
   <p class="mut sm">${t('Tap a word to hear it and see its meaning.', 'শুনতে ও অর্থ দেখতে যেকোনো শব্দে চাপ দিন।')}</p><div class="card" style="padding:10px 6px">${s.lines.map((l, i) => `<div class="line" data-line="${i}"><div class="grow"><div class="de" lang="de">${tokens(l.de)}</div>${subs(l)}</div>${snd(l.de)}</div>`).join('')}</div>`;
 }
 const tokens = s => s.split(/([A-Za-zÄÖÜäöüßé]+(?:-[A-Za-zÄÖÜäöüßé]+)*)/).map((p, i) => i % 2 ? `<span class="tok" role="button" tabindex="0" data-tok="${esc(p)}">${p}</span>` : esc(p)).join('');
-export function playAll(lang) { sequence(reading.lines.map(l => [l[lang], lang]), i => { document.querySelectorAll('.line').forEach(x => x.classList.toggle('on', +x.dataset.line === i)); const l = document.querySelector('.line.on'); if (l) l.scrollIntoView({ block: 'nearest' }); }); }
+export function playAll(lang) { sequence(reading.lines.map(l => [l[lang], lang]), i => { document.querySelectorAll('.line').forEach(x => x.classList.toggle('on', +x.dataset.line === i)); const l = document.querySelector('.line.on'); if (l) l.scrollIntoView({ block: 'nearest' }); }, lang === 'de' ? 650 : 350); }
 // Redraws the current story after a subtitle switch.
 export function refresh() { if (P && cur().type === 'read') { const y = scrollY; stop(); show(); window.scrollTo(0, y); } }

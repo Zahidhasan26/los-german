@@ -323,4 +323,404 @@ fünf|five|পাঁচ
 achtundzwanzig|twenty-eight|আটাশ
 dreißig|thirty|ত্রিশ
 fünfzig|fifty|পঞ্চাশ
-`;
+Lea,Jan,Jans,Omar,Nina,Berger,Sato,Ute,Bens,Yusuf,Mira,Vogel,Herrn Vogel|a name|একটি নাম
+Paris,Dortmund|a city|একটি শহর
+Herrn|Mr (form of Herr)|মিস্টার (Herr-এর রূপ)
+sich|himself, herself, themselves (part of the verb)|নিজেকে (ক্রিয়ার অংশ)
+als|when, as, than|যখন, হিসেবে, চেয়ে
+bester,beste,besten,bestes|best|সেরা
+derselben,dieselbe,derselbe,selben|same|একই
+zweimal|twice|দুবার
+pro|per|প্রতি
+Theorie|theory|তত্ত্ব
+darauf|on it|তার ওপর
+gib|give! (geben)|দাও (geben)
+geschaut,schaut,schaute|looked, looks (schauen)|তাকিয়েছে, তাকায় (schauen)
+nächste,nächsten,nächstes,nächster|next|পরবর্তী
+eines|one (eines Abends: one evening)|এক (eines Abends: এক সন্ধ্যায়)
+still|quiet|চুপচাপ
+recht,Recht|right (recht haben: to be right)|ঠিক (recht haben: ঠিক হওয়া)
+getauscht,tauschen|swapped (tauschen)|বদল করেছে (tauschen)
+länger|longer|বেশি লম্বা, বেশিক্ষণ
+teure,teuren,teurer,teures|expensive|দামি
+setzte,setzt,setzen|sat down, sits down (sich setzen)|বসল, বসে (sich setzen)
+Wahrheit|truth|সত্য
+Gewürz,Gewürze|spice|মসলা
+allen,aller,alles|all, everybody|সব, সবাই
+fünfzehn|fifteen|পনেরো
+fünfundzwanzig|twenty-five|পঁচিশ
+selbst|oneself; even|নিজে; এমনকি
+Tierärztin,Tierarzt|vet|পশু চিকিৎসক
+lächelt,lächeln,lächelte|smiles, to smile (lächeln)|মুচকি হাসে (lächeln)
+Busfahrerin,Busfahrer|bus driver|বাসচালক
+letzte,letzten,letzter,letztes|last|শেষ, গত
+Hauptsache|the main thing|আসল কথা
+Gartenweg|Gartenweg (street name)|গার্টেনভেগ (রাস্তার নাম)
+Bonn,Bremen,Graz,Ulm,Zürich|name of a city|একটি শহরের নাম
+Meier,Demir,Ella,Reza,Krause,Krauses,Lutz,Farhana,Rahman,Ida,Theo,Holger,Emil,Paula,Lindner,Samira,Marie|a name|একটি নাম
+Miras|Mira’s|মিরার
+Dhaka|Dhaka|ঢাকা
+Ghana|Ghana|ঘানা
+Afrika|Africa|আফ্রিকা
+Alpen|the Alps|আল্পস পর্বতমালা
+diesem|this (dative)|এই
+euch|you, to you (plural)|তোমাদের, তোমাদেরকে
+bisher|so far|এ পর্যন্ত
+liebstes,liebsten|favourite|সবচেয়ে প্রিয়
+Pilot,Pilotin|pilot|বিমানচালক
+Uniform|uniform|ইউনিফর্ম
+Lieblingsfach|favourite subject|প্রিয় বিষয়
+zweite|second|দ্বিতীয়
+dritte|third|তৃতীয়
+zwanzigste|twentieth|বিশতম
+geantwortet|answered|উত্তর দিয়েছে
+deins|yours|তোমারটা
+Klar|sure, of course|অবশ্যই
+behalten|to keep|রেখে দেওয়া
+los|off, away|চলো, ছাড়া
+Worüber|about what|কী নিয়ে
+Worum|about what (es geht um)|কী নিয়ে
+Wofür|what for|কিসের জন্য
+dafür|for it, in favour|এর জন্য, পক্ষে
+darüber|about it|এ নিয়ে
+davon|of it, from it|এর, এ থেকে
+dazu|about that, to it|এ বিষয়ে
+darin|in it|এর ভেতরে
+daran|on it, of it|এতে
+gerufen,rief,riefen|called|ডেকেছে, ডেকেছিল
+wärmer|warmer|আরও গরম
+größer|bigger|আরও বড়
+größte,größter|biggest|সবচেয়ে বড়
+älter,älteren|older, elderly|বয়সে বড়, বয়স্ক
+kürzer|shorter|আরও ছোট
+höher|higher|আরও উঁচু
+Sängerin|singer (woman)|গায়িকা
+Hauptperson|main character|প্রধান চরিত্র
+Vase|vase|ফুলদানি
+Lust|desire (Lust haben: feel like)|ইচ্ছা
+Stadtpark|city park|শহরের পার্ক
+Abgemacht|agreed, it’s a deal|ঠিক আছে, কথা পাকা
+Monatsende|end of the month|মাসের শেষ
+Arbeitszeiten|working hours|কাজের সময়
+vorher|before that|এর আগে
+dreimal|three times|তিনবার
+geschossen|shot, scored|গোল করেছে, ছুড়েছে
+siebzig|seventy|সত্তর
+achthundert|eight hundred|আটশো
+zwanzigtausend|twenty thousand|বিশ হাজার
+vierzig|forty|চল্লিশ
+eins|one|এক
+Tausende|thousands|হাজার হাজার
+Million|million|দশ লাখ
+Millionäre|millionaires|কোটিপতিরা
+Iss|eat!|খাও!
+reicht|is enough|যথেষ্ট
+öfter|more often|আরও ঘন ঘন
+Läufer|runner|দৌড়বিদ
+schaffen,schaffst,schaffe,schafft|to manage, succeed|পারা, সফল হওয়া
+anderer|other, different|অন্য, ভিন্ন
+fair|fair|ন্যায্য
+bezweifle|doubt (bezweifeln)|সন্দেহ করি (bezweifeln)
+andererseits|on the other hand|অন্যদিকে
+anstrengend|tiring|ক্লান্তিকর
+Weißt|know (du, wissen)|জানো
+Innenstadt|city centre|শহরের কেন্দ্র
+autofrei|car-free|গাড়িমুক্ত
+testen,getestet|to test|পরীক্ষা করা
+Kastanienbaum|chestnut tree|চেস্টনাট গাছ
+schlug|hit; schlug vor: suggested|মারল; schlug vor: প্রস্তাব দিল
+fällen|to cut down (a tree)|(গাছ) কেটে ফেলা
+Äste|branches|ডালপালা
+Schatten|shade, shadow|ছায়া
+gilt|is valid, applies (gelten)|কার্যকর হয় (gelten)
+mitreden|to have a say|মত দেওয়া
+klärte|cleared; klärte auf: solved|সমাধান করল
+gefasst|caught|ধরা পড়েছে
+unverletzt|unhurt|অক্ষত
+Täter|culprit|অপরাধী
+Zeugin|witness (woman)|সাক্ষী (নারী)
+Nordstadt|north of the city|শহরের উত্তর অংশ
+vorerst|for now|আপাতত
+vorbei|past, over; round|পার হয়ে, শেষ
+Montagabend|Monday evening|সোমবার সন্ধ্যা
+stieg|climbed; stieg aus: got out|উঠল; stieg aus: নামল
+Wagen|car|গাড়ি
+Rücksitz|back seat|পেছনের সিট
+erschrak|got a fright|চমকে গেল
+Besonderes|something special|বিশেষ কিছু
+getan|done (tun)|করেছে (tun)
+Finder|finder|যে খুঁজে পেয়েছে
+gesunken|gone down, sunk|কমেছে, ডুবেছে
+werfen,Wirf|to throw|ছোড়া, ফেলা
+Gas|gas|গ্যাস
+Tonne|bin; tonne|ড্রাম; টন
+Tonnen|bins; tonnes|ড্রাম; টন
+Erklärung|explanation|ব্যাখ্যা
+zwölfjährigen|twelve-year-old|বারো বছর বয়সী
+Planet|planet|গ্রহ
+Chips,Kartoffelchips|crisps|চিপস
+des|of the (genitive)|-এর (জেনিটিভ)
+Gar|at all (gar kein: none at all)|একদমই
+Rad|bike; wheel|সাইকেল; চাকা
+Deutschkenntnisse|knowledge of German|জার্মান জানা
+anerkannt|recognised|স্বীকৃত
+gewesen|been (sein)|ছিল (sein)
+Klinik,Universitätsklinik|hospital, clinic|হাসপাতাল, ক্লিনিক
+Bäckerin|baker (woman)|বেকার (নারী)
+welchem|which (dative)|কোন
+Erfolgs|of the success|সাফল্যের
+wirkt|seems, has an effect|মনে হয়, কাজ করে
+denen|whom, which (dative plural)|যাদেরকে
+denselben|the same|একই
+Föhn|hairdryer|হেয়ার ড্রায়ার
+trocknet|dries|শুকায়
+dunkelblau|dark blue|গাঢ় নীল
+Rettung|rescue|উদ্ধার
+Zettel|note, slip of paper|চিরকুট
+Rückseite|back, reverse side|উল্টো পিঠ
+eigenes|own|নিজের
+Weltreise|trip around the world|বিশ্বভ্রমণ
+wäre,wären,wärst|would be (sein)|হতো (sein)
+verschieben|to postpone|পেছানো
+Flügel|wing, wings|ডানা
+hinfahren|to go there|সেখানে যাওয়া
+ansehen|to look at|দেখা
+Lotto|lottery|লটারি
+Lottoschein|lottery ticket|লটারির টিকিট
+unterwegs|on the way|পথে
+ruhen|to rest|বিশ্রাম নেওয়া, রেখে দেওয়া
+jede,Jedes,jedem|every, each|প্রতিটি, প্রত্যেক
+Beeindruckend|impressive|মুগ্ধ করার মতো
+geröstet|roasted|ভাজা
+gemahlen|ground (mahlen)|গুঁড়ো করা
+Blasen|bubbles|বুদবুদ
+Meister|master (craftsman)|প্রধান কারিগর
+Heimlich|secretly|গোপনে
+Versehen|mistake (aus Versehen: by mistake)|ভুল (aus Versehen: ভুল করে)
+verbrannt|burnt|পোড়া
+per|by, per|মাধ্যমে
+Service|service|সেবা
+geehrte|dear (formal letter)|মাননীয় (চিঠিতে)
+Toaster|toaster|টোস্টার
+Selbstverständlich|of course|অবশ্যই
+Puppen|dolls|পুতুল
+hängte|hung|টাঙাল
+zurückhaben|to have back|ফেরত পাওয়া
+Beschwerdebrief|letter of complaint|অভিযোগপত্র
+Streiks|strike (genitive)|ধর্মঘটের
+fasse|grasp; fasse zusammen: summarise|fasse zusammen: সংক্ষেপে বলি
+Punkt,Punkte|point|বিষয়, বিন্দু
+Sprich|speak!|কথা বলো!
+Beachten|to note, pay attention to|খেয়াল করা
+Je|the … (je … desto)|যত (je … desto)
+desto|the … (je … desto)|তত (je … desto)
+entweder|either|হয় (… নয়)
+weder|neither|না (… না)
+sowohl|both (sowohl … als auch)|দুটোই (sowohl … als auch)
+bereite|prepare (vorbereiten)|প্রস্তুত করি (vorbereiten)
+Radfahren|cycling|সাইকেল চালানো
+Radwege|cycle paths|সাইকেলের পথ
+Heimatland|home country|নিজের দেশ
+ändern|to change|বদলানো
+Gewürzen|spices|মসলা
+Unterau,Kleinstedt|name of a village or town|একটি জায়গার নাম
+Jakob,Adler,Renate,Gisela,Renates,Wendt,Sobek,Pohl,Vogt,Nadia,Mehmet,Seidel,Priya,Wiebke|a name|একটি নাম
+Asien|Asia|এশিয়া
+Berliner|of Berlin|বার্লিনের
+Norddeutschland|northern Germany|উত্তর জার্মানি
+gewagt|bold, risky|সাহসী, ঝুঁকিপূর্ণ
+voraus,Voraus|ahead, in advance|আগে, অগ্রিম
+zwar|admittedly (zwar … aber)|যদিও, বটে (zwar … aber)
+optimistisch|optimistic|আশাবাদী
+geirrt|been mistaken (sich irren)|ভুল করেছে (sich irren)
+riskant|risky|ঝুঁকিপূর্ণ
+Homeoffice|working from home|ঘরে বসে কাজ
+abschaffen|to abolish|তুলে দেওয়া
+Kontakt|contact|যোগাযোগ
+schlagen|to hit; schlagen vor: suggest|মারা; schlagen vor: প্রস্তাব করা
+stattdessen|instead|এর বদলে
+eigene,eigenen|own|নিজের
+vom|from the, by the|থেকে, দ্বারা
+fließt|flows|বয়ে যায়
+Fähre|ferry|ফেরি
+überqueren|to cross|পার হওয়া
+Kreis|district; circle|জেলা; বৃত্ত
+heftige|fierce|তীব্র
+Fährmann|ferryman|মাঝি
+Versammlung|meeting, assembly|সভা
+hinübergehen|to walk across|হেঁটে পার হওয়া
+hinüber|across, over|ওপারে
+Ufer|river bank|নদীর পাড়
+eilig|hurried (es eilig haben: be in a hurry)|তাড়া (es eilig haben: তাড়া থাকা)
+Berühmtheit|celebrity|বিখ্যাত ব্যক্তি
+steigen,steigt,gestiegen|to rise|বাড়া
+steigenden|rising|বাড়তে থাকা
+Wirkung|effect|প্রভাব
+werten|to judge; werten aus: evaluate|মূল্যায়ন করা; werten aus: বিশ্লেষণ করা
+Prozent|per cent|শতাংশ
+etwa|about; perhaps|প্রায়; নাকি
+Drittel|third (one third)|এক-তৃতীয়াংশ
+sank|sank, fell|কমেছিল
+hundert|hundred|একশো
+dreihundert|three hundred|তিনশো
+Sechzig|sixty|ষাট
+sechzehn|sixteen|ষোলো
+neunzig|ninety|নব্বই
+neunundneunzig|ninety-nine|নিরানব্বই
+hundertste,hundertsten|hundredth|শততম
+vierten|fourth|চতুর্থ
+sechsten|sixth|ষষ্ঠ
+Studienplatz|university place|বিশ্ববিদ্যালয়ে আসন
+beschränken|to limit|সীমিত রাখা
+Fragebögen|questionnaires|প্রশ্নপত্র
+anzugeben|to state (angeben)|উল্লেখ করতে (angeben)
+Professorin|professor (woman)|অধ্যাপক (নারী)
+manche|some|কিছু কিছু
+andere,anderen|other, others|অন্য, অন্যরা
+zwischendurch|in between|মাঝে মাঝে
+lautete|read, was (wording)|লেখা ছিল
+Forscherin|researcher (woman)|গবেষক (নারী)
+leiser|more quietly|আরও আস্তে
+Labor|laboratory|গবেষণাগার
+Gefangenen|prisoners|বন্দীরা
+worden|been (passive)|হয়েছে (কর্মবাচ্য)
+aufgebaut|built up|গড়ে তোলা
+Präsident,Präsidenten|president|রাষ্ট্রপতি
+Volk|people, nation|জনগণ
+geändert,änderte|changed|বদলানো, বদলেছিল
+errichtet|put up, erected|স্থাপিত
+Kofferraum|boot (of a car)|গাড়ির ডিকি
+Unglaublich|unbelievable|অবিশ্বাস্য
+voneinander|from each other|একে অপর থেকে
+entfernt|away, distant; removed|দূরে; সরানো
+zerrissen|torn|ছেঁড়া
+behielt|kept|রেখে দিল
+Hälfte|half|অর্ধেক
+sei,seien|is, are (reported speech, sein)|নাকি … হয় (অন্যের কথা, sein)
+Nachthemd|nightdress|রাতের পোশাক
+Menge|crowd; amount|ভিড়; পরিমাণ
+zusammengeklebt|glued together|জোড়া লাগানো
+Riss|tear, crack|ছেঁড়া দাগ, ফাটল
+Öffnung|opening|খোলা
+Woran|by what, on what|কী দিয়ে, কিসে
+erkannte|recognised|চিনল
+Mitarbeiter|employee, employees|কর্মী
+härter|tougher, harder|আরও কঠিন
+Pflege|nursing, care|সেবা
+Pflegekräften|nursing staff|সেবাকর্মী
+herrscht|prevails|বিরাজ করে
+lohnt|is worth it|লাভজনক, মূল্য আছে
+Elektroautos|electric cars|বৈদ্যুতিক গাড়ি
+Krise|crisis|সংকট
+Konzentration|concentration|মনোযোগ
+Radverkehr|bicycle traffic|সাইকেল চলাচল
+schätzen|to value; estimate|মূল্য দেওয়া; অনুমান করা
+Summe|sum|অঙ্ক, পরিমাণ
+angesichts|in view of|বিবেচনায়
+Lage|situation; location|পরিস্থিতি; অবস্থান
+Uhrenfabrik|watch factory|ঘড়ির কারখানা
+Wendt-Uhr|Wendt watch|ভেন্ট ঘড়ি
+mechanischen|mechanical|যান্ত্রিক
+Berater|consultant|পরামর্শক
+Produktion|production|উৎপাদন
+beschleunigen|to speed up|গতি বাড়ানো
+Bedenkzeit|time to think|ভাবার সময়
+Arbeiterinnen|workers (women)|নারী কর্মীরা
+wirkte|had an effect; seemed|প্রভাব ফেলল; মনে হলো
+Arbeitsstunden|working hours|কাজের ঘণ্টা
+freiwillig|voluntary|ঐচ্ছিক, স্বেচ্ছায়
+Direktorin|director (woman)|পরিচালক (নারী)
+Fakten|facts|তথ্য
+Zahlung,Bezahlung|payment|টাকা পরিশোধ
+melde|report; melde mich: get in touch|জানাই; melde mich: যোগাযোগ করি
+Schwierigkeiten|difficulties|অসুবিধা
+beendet|finished|শেষ
+gepflanzt|planted|লাগানো
+stürmte|was stormy|ঝড় হচ্ছিল
+Schutz|protection|রক্ষা
+Bauarbeiten|building work|নির্মাণকাজ
+Sperrung|closure|বন্ধ করা
+gesperrt|closed off|বন্ধ
+längsten|longest|সবচেয়ে লম্বা
+Respekt|respect|সমীহ
+davor|of it, before it|এর আগে, এতে
+Erteilung|granting|প্রদান
+Rückfragen|queries|পাল্টা প্রশ্ন
+stets|always|সবসময়
+unklug|unwise|অবিবেচক
+weist|points; weist zurück: rejects|দেখায়; weist zurück: প্রত্যাখ্যান করে
+unrealistisch|unrealistic|অবাস্তব
+stammt|comes from|এসেছে (উৎস)
+Ordnung|order (in Ordnung: fine)|শৃঙ্খলা (in Ordnung: ঠিক আছে)
+Tat|deed|কাজ, কৃতকর্ম
+Kontrolle|control|নিয়ন্ত্রণ
+Knall|bang|বিকট শব্দ
+verkleinert|made smaller|ছোট করা
+Veränderungen|changes|পরিবর্তন
+Kanarienvogel|canary|ক্যানারি পাখি
+ansteckend|contagious|ছোঁয়াচে
+geräumt|cleared, evacuated|খালি করা
+Anrufer|caller|ফোনকারী
+Bewohner|resident, residents|বাসিন্দা
+bereits|already|ইতিমধ্যে
+Reporterin|reporter (woman)|প্রতিবেদক (নারী)
+Stockwerk|floor, storey|তলা
+Käfig|cage|খাঁচা
+Stille|quiet, silent|নীরব
+brannte|was burning|জ্বলছিল
+informierte|informed|জানিয়েছিল
+unbekannter|unknown|অচেনা
+häufiges|frequent|ঘন ঘন, প্রচলিত
+positiv|positive|ইতিবাচক
+dessen|whose (der, das)|যার (der, das)
+deren|whose (die, plural)|যার, যাদের (die, বহুবচন)
+wirkungsvoll|effective|প্রভাবশালী
+Autor,Autors|author|লেখক
+Autorin|author (woman)|লেখিকা
+wahr|true|সত্য
+fandest|found (du)|(তুমি) পেয়েছিলে, লেগেছিল
+allem|all (vor allem: above all)|সব (vor allem: বিশেষ করে)
+verbrennt|burns|পোড়ায়
+tatsächlich|actually|আসলেই
+Antiquariat|second-hand bookshop|পুরোনো বইয়ের দোকান
+Pianistin|pianist (woman)|পিয়ানোবাদক (নারী)
+existierte|existed|ছিল, টিকে ছিল
+Telefonbuch|phone book|ফোনবই
+Exemplar|copy (of a book)|কপি
+herausgeschnitten|cut out|কেটে বের করা
+sprachlos|speechless|হতবাক
+vorkam|occurred|ঘটত
+Leser|reader|পাঠক
+spürt|feels|অনুভব করে
+Besondere|the special thing|বিশেষ দিক
+dankbar|grateful|কৃতজ্ঞ
+ältere|older, elderly|বয়স্ক
+Fahrgäste|passengers|যাত্রীরা
+Betracht|consideration (in Betracht ziehen)|বিবেচনা (in Betracht ziehen)
+Interesse|interest|আগ্রহ
+Klingt|sounds|শোনায়
+klangen|sounded|শোনাত
+Spieß|spear (den Spieß umdrehen: turn the tables)|বর্শা (den Spieß umdrehen: উল্টো চাল দেওয়া)
+umzudrehen|to turn round|উল্টাতে
+lehne,lehnte|lean; lehne ab: refuse|হেলান দেওয়া; lehne ab: প্রত্যাখ্যান করি
+daher|therefore|তাই
+Darunter|below that|এর নিচে
+führte|led; führte auf: listed|চালাত; führte auf: তালিকা দিল
+Erstaunen|astonishment|বিস্ময়
+ernsthaft|seriously|গুরুত্বের সঙ্গে
+bemerkt|noticed|খেয়াল করেছে
+Silbe|syllable|শব্দাংশ
+Überraschung|surprise|চমক
+wohl|probably|সম্ভবত
+persönlich|personally|ব্যক্তিগতভাবে
+musikalisch|musical|সংগীতপ্রেমী
+Gratisplatz|free seat|বিনা পয়সার আসন
+Curry|curry|কারি
+gekränkt|hurt, offended|মনে কষ্ট পাওয়া
+wochenlang|for weeks|সপ্তাহের পর সপ্তাহ
+entsetzt|horrified|আঁতকে ওঠা
+riesiges|huge|বিরাট
+Lob|praise|প্রশংসা
+schauen|to look|দেখা
+Abschiedsfest|farewell party|বিদায় অনুষ্ঠান
+unfreundlich|unfriendly|অবন্ধুসুলভ`;

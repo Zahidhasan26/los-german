@@ -5,7 +5,7 @@ export const adapter = {
   load() { try { return localStorage.getItem(KEY); } catch { return memory; } },
   save(text) { memory = text; try { localStorage.setItem(KEY, text); return true; } catch { return false; } }
 };
-const fresh = () => ({ v: 1, set: { lang: '', subEn: true, subBn: true, exam: '', mins: 25, slow: false, auto: true }, done: {}, cards: {}, miss: {}, days: {}, exam: [], read: {} });
+const fresh = () => ({ v: 1, set: { lang: '', subEn: true, subBn: true, exam: '', mins: 25, level: 'A1', slow: false, auto: true }, done: {}, cards: {}, miss: {}, days: {}, exam: [], read: {} });
 const isObj = x => x && typeof x === 'object' && !Array.isArray(x);
 const num = (x, d = 0) => (typeof x === 'number' && isFinite(x) ? x : d);
 const DAY = /^\d{4}-\d\d-\d\d$/;
@@ -13,7 +13,7 @@ const DAY = /^\d{4}-\d\d-\d\d$/;
 export function clean(d) {
   const f = fresh(); if (!isObj(d) || d.v !== 1) return null;
   const s = isObj(d.set) ? d.set : {};
-  f.set = { lang: ['en', 'bn'].includes(s.lang) ? s.lang : '', subEn: s.subEn !== false, subBn: s.subBn !== false, exam: DAY.test(s.exam) ? s.exam : '', mins: [15, 25, 40].includes(s.mins) ? s.mins : 25, slow: s.slow === true, auto: s.auto !== false };
+  f.set = { lang: ['en', 'bn'].includes(s.lang) ? s.lang : '', subEn: s.subEn !== false, subBn: s.subBn !== false, exam: DAY.test(s.exam) ? s.exam : '', mins: [15, 25, 40].includes(s.mins) ? s.mins : 25, level: ['A1', 'A2', 'B1', 'B2'].includes(s.level) ? s.level : 'A1', slow: s.slow === true, auto: s.auto !== false };
   const id = k => /^[\w:.-]{1,60}$/.test(k);
   for (const k of ['done', 'read']) if (isObj(d[k])) for (const [a, b] of Object.entries(d[k])) if (id(a) && DAY.test(b)) f[k][a] = b;
   if (isObj(d.cards)) for (const [a, c] of Object.entries(d.cards)) if (id(a) && isObj(c)) f.cards[a] = { e: Math.min(3, Math.max(1.3, num(c.e, 2.3))), i: Math.max(0, num(c.i)), d: DAY.test(c.d) ? c.d : today(), r: num(c.r) };

@@ -1,7 +1,7 @@
-// CEFR path. A1 is ready. For the other levels, "units" lists the plan; add content the same way as A1.
+// CEFR path. Levels marked "ready: true" are open in the app. "units" lists the plan of each level.
 export default [
   { id: 'A1', ready: true, en: 'Beginner', bn: 'শুরু', goal: 'You can handle simple everyday situations and introduce yourself.', goalBn: 'আপনি দৈনন্দিন সহজ পরিস্থিতি সামলাতে ও নিজের পরিচয় দিতে পারেন।' },
-  { id: 'A2', en: 'Elementary', bn: 'প্রাথমিক', goal: 'You can talk about your past, your surroundings and routine matters.', goalBn: 'আপনি নিজের অতীত, আশপাশ ও নিয়মিত বিষয় নিয়ে কথা বলতে পারেন।',
+  { id: 'A2', ready: true, en: 'Elementary', bn: 'প্রাথমিক', goal: 'You can talk about your past, your surroundings and routine matters.', goalBn: 'আপনি নিজের অতীত, আশপাশ ও নিয়মিত বিষয় নিয়ে কথা বলতে পারেন।',
     units: ['Life story and past tense|জীবনের গল্প ও অতীত কাল', 'School and training|স্কুল ও প্রশিক্ষণ', 'Media and communication|মিডিয়া ও যোগাযোগ', 'Feelings and relationships|অনুভূতি ও সম্পর্ক', 'Comparing things|তুলনা করা', 'Culture and events|সংস্কৃতি ও অনুষ্ঠান', 'Work and applications|কাজ ও আবেদন', 'Health and sport|স্বাস্থ্য ও খেলাধুলা', 'Because, that, when: longer sentences|weil, dass, wenn: লম্বা বাক্য', 'A2 practice exam|A2 অনুশীলন পরীক্ষা'] },
   { id: 'B1', en: 'Intermediate', bn: 'মাধ্যমিক', goal: 'You can give opinions, tell stories and manage most situations while travelling.', goalBn: 'আপনি মতামত দিতে, গল্প বলতে ও ভ্রমণের বেশির ভাগ পরিস্থিতি সামলাতে পারেন।',
     units: ['Opinions and discussions|মতামত ও আলোচনা', 'News and society|সংবাদ ও সমাজ', 'Environment|পরিবেশ', 'Working in Germany|জার্মানিতে কাজ করা', 'Relative clauses|সম্পর্কসূচক বাক্যাংশ', 'Wishes and politeness: Konjunktiv II|ইচ্ছা ও ভদ্রতা: Konjunktiv II', 'Passive|কর্মবাচ্য', 'Letters and complaints|চিঠি ও অভিযোগ', 'Giving a presentation|উপস্থাপনা দেওয়া', 'B1 practice exam|B1 অনুশীলন পরীক্ষা'] },

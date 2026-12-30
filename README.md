@@ -1,6 +1,6 @@
 # Los! Learn German
 
-A German course for A1 with English and Bangla help. A plain website: no build tools, no server, no account.
+A German course from A1 to B2 with English and Bangla help. A plain website: no build tools, no server, no account.
 
 ## Put it online
 
@@ -18,13 +18,16 @@ To try it on a computer: run `python3 -m http.server` in this folder and open ht
 |---|---|
 | Unit 1 to 12: words, tips, sentences, talk, story | `content/unit01.js` … |
 | Bangla for each unit | `content/bn/unit01.js` … (same order as the unit file) |
-| Extra words by topic | `content/wordbank.js` |
+| A2, B1, B2 lessons (units 13 to 39) | `content/a2.js`, `b1.js`, `b2.js` |
+| Extra words by topic, A1 | `content/wordbank.js`, `wordbank2.js` |
+| Extra words by topic, A2 to B2 | `content/a2words.js`, `b1words.js`, `b2words.js` |
+| Verb forms | `content/verbs.js` |
 | Extra grammar | `content/grammar.js` |
 | Alphabet, sounds, numbers, phrases | `content/basics.js` |
 | The longer book | `content/book1.js` |
 | Meanings when a story word is tapped | `content/glossary.js` |
-| Practice exam | `content/exam.js` |
-| A1 to B2 plan | `content/levels.js` |
+| Practice exam (A1 only so far) | `content/exam.js` |
+| Level plan, and which levels are open (`ready: true`) | `content/levels.js` |
 | Which textbook page goes with which unit | `content/mybooks.js` |
 
 After a change run `node validate.mjs` (finds missing translations and mistakes) and `node build.mjs` (so installed apps get the new version).
