@@ -60,6 +60,7 @@ function build2(u, n, no, level) {
     story: { title: u.st[0], lines: rows(u.st[1]).map(([de, en, bn]) => ({ de, en, bn })), q: tl(u.st[2]).map(([q, en, bn, a, b, c, i]) => ({ q, en, bn, o: [a, b, c], a: +i })) } };
 }
 // A level appears once it is marked ready in content/levels.js (the scripts set ALL_LEVELS to see everything).
+export const isOpen = id => !!globalThis.ALL_LEVELS || !!LV.find(l => l.id === id)?.ready;
 const more = [['A2', a2, a2w], ['B1', b1l, b1w], ['B2', b2l, b2w]].filter(([lv]) => globalThis.ALL_LEVELS || LV.find(l => l.id === lv).ready);
 export const units = U.map((u, i) => ({ ...build(u, Bn[i], i + 1), no: i + 1, level: 'A1' }));
 for (const [lv, us] of more) us.forEach((u, i) => units.push(build2(u, units.length + 1, i + 1, lv)));

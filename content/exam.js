@@ -1,6 +1,7 @@
 // One complete A1 practice exam in the format of "Goethe-Zertifikat A1: Start Deutsch 1". All texts are original.
 // Speakers: m = man, f = woman, n = narrator.  rf items: a = true (richtig) / false (falsch).  why: "English|Bangla".
 export default {
+  like: 'Goethe-Zertifikat A1 (Start Deutsch 1)',
   minutes: { hoeren: 20, lesen: 25, schreiben: 20, sprechen: 15 },
   hoeren: [
     { id: 'h1', plays: 2, en: 'Listen to six short talks. Choose a, b or c. You hear each one twice.', bn: 'ছয়টি ছোট কথোপকথন শুনুন। a, b বা c বেছে নিন। প্রতিটি দুবার শুনবেন।', items: [

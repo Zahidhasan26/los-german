@@ -1,6 +1,6 @@
 // Checks the learning content for mistakes. Run: node validate.mjs
 import { units, A1words } from './js/content.js';
-import G from './content/grammar.js'; import B from './content/book1.js'; import X from './content/exam.js';
+import G from './content/grammar.js'; import B from './content/book1.js'; import EX from "./content/exams.js"; const X = EX.A1;
 import { tokenGloss } from './js/gloss.js';
 let bad = 0; const err = (...a) => { bad++; console.log('✗', ...a); };
 const norm = s => s.replace(/[*.,!?„“"–:]/g, '').replace(/\s+/g, ' ').trim().toLowerCase().split(' ').sort().join(' ');
@@ -25,5 +25,8 @@ const lines = [...units.flatMap(u => u.story.lines.map(l => l.de)), ...B.chapter
 for (const c of B.chapters) for (const l of c.lines.trim().split('\n')) if (l.split('|').length !== 3) err('book line', l);
 for (const l of lines) for (const t of l.match(/[A-Za-zÄÖÜäöüßé]+(?:-[A-Za-zÄÖÜäöüßé]+)*/g)) if (!tokenGloss(t)) missing.set(t, l);
 if (missing.size) err('no gloss for', missing.size, [...missing.keys()].join(' '));
-const n = p => p.reduce((s, x) => s + x.items.length, 0); if (n(X.hoeren) !== 15 || n(X.lesen) !== 15) err('exam counts');
+const n = p => p.reduce((s, x) => s + x.items.length, 0), want = { A1: 15, A2: 20, B1: 30, B2: 30 };
+for (const [lv, E] of Object.entries(EX)) { if (n(E.hoeren) !== want[lv] || n(E.lesen) !== want[lv]) err('exam counts ' + lv);
+  for (const p of [...E.hoeren, ...E.lesen]) { p.items.forEach(i => { if (!i.why || i.why.split('|').length !== 2) err('exam reason ' + lv + ' ' + i.q); if (typeof i.a === 'number' && !(p.opts || i.o)[i.a]) err('exam answer ' + lv + ' ' + i.q); });
+    const g = p.aud || p.texts; if (g && g.flatMap(x => x.items).join() !== p.items.map((_, i) => i).join()) err('exam text order ' + lv + ' ' + p.id); } }
 console.log(bad ? `${bad} problems` : `OK: ${units.length} units, ${A1words.length} words, ${lines.length} story lines`); process.exit(bad ? 1 : 0);

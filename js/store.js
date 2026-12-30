@@ -19,7 +19,7 @@ export function clean(d) {
   if (isObj(d.cards)) for (const [a, c] of Object.entries(d.cards)) if (id(a) && isObj(c)) f.cards[a] = { e: Math.min(3, Math.max(1.3, num(c.e, 2.3))), i: Math.max(0, num(c.i)), d: DAY.test(c.d) ? c.d : today(), r: num(c.r) };
   if (isObj(d.miss)) for (const [a, m] of Object.entries(d.miss)) if (id(a) && isObj(m)) f.miss[a] = { n: num(m.n, 1), ok: num(m.ok) };
   if (isObj(d.days)) for (const [a, m] of Object.entries(d.days)) if (DAY.test(a) && isObj(m)) f.days[a] = { n: num(m.n), ok: num(m.ok), rev: num(m.rev) };
-  if (Array.isArray(d.exam)) f.exam = d.exam.filter(e => isObj(e) && DAY.test(e.date) && ['hoeren', 'lesen', 'schreiben', 'sprechen'].includes(e.part)).map(e => ({ date: e.date, part: e.part, score: num(e.score), max: num(e.max, 15) || 15 }));
+  if (Array.isArray(d.exam)) f.exam = d.exam.filter(e => isObj(e) && DAY.test(e.date) && ['hoeren', 'lesen', 'schreiben', 'sprechen'].includes(e.part)).map(e => ({ date: e.date, part: e.part, score: num(e.score), max: num(e.max, 15) || 15, lv: ['A1', 'A2', 'B1', 'B2'].includes(e.lv) ? e.lv : 'A1' }));
   return f;
 }
 const pad = n => String(n).padStart(2, '0');

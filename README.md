@@ -26,7 +26,7 @@ To try it on a computer: run `python3 -m http.server` in this folder and open ht
 | Alphabet, sounds, numbers, phrases | `content/basics.js` |
 | The longer book | `content/book1.js` |
 | Meanings when a story word is tapped | `content/glossary.js` |
-| Practice exam (A1 only so far) | `content/exam.js` |
+| Practice exams | `content/exam.js` (A1), `examA2.js`, `examB1.js`, `examB2.js` |
 | Level plan, and which levels are open (`ready: true`) | `content/levels.js` |
 | Which textbook page goes with which unit | `content/mybooks.js` |
 
@@ -40,4 +40,4 @@ Progress is saved in the browser (`js/store.js`). To use a database such as Fire
 
 ## Credits
 
-Single German words: recordings from Wikimedia Commons, trimmed, levelled and joined; every speaker, licence and source file is listed in `content/recordings.json` and on the app's credits page. Changed recordings are shared under the same licences (mostly CC BY-SA). Voices: Supertonic 3 (German sentences and the remaining words; model by Supertone Inc., OpenRAIL-M), Piper "Thorsten" (German letters and a few words, CC0), Piper "LJSpeech" (English, public domain), Coqui VITS Bangla female by mobassir94 (Apache 2.0). Fonts: Inter, Jost, Noto Sans Bengali (SIL Open Font License). PDF viewer: PDF.js by Mozilla (Apache 2.0). Lessons, stories and the practice exam are original. The exam copies the format of "Start Deutsch 1" and is not an official Goethe-Institut exam.
+Single German words: recordings from Wikimedia Commons, trimmed, levelled and joined; every speaker, licence and source file is listed in `content/recordings.json` and on the app's credits page. Changed recordings are shared under the same licences (mostly CC BY-SA). Voices: Supertonic 3 (German sentences and the remaining words; model by Supertone Inc., OpenRAIL-M), Piper "Thorsten" (German letters and a few words, CC0), Piper "LJSpeech" (English, public domain), Coqui VITS Bangla female by mobassir94 (Apache 2.0). Fonts: Inter, Jost, Noto Sans Bengali (SIL Open Font License). PDF viewer: PDF.js by Mozilla (Apache 2.0). Lessons, stories and the practice exams are original. The exams copy the format of the Goethe certificates and are not official Goethe-Institut exams.

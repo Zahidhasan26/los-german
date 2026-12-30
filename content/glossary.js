@@ -723,4 +723,387 @@ riesiges|huge|বিরাট
 Lob|praise|প্রশংসা
 schauen|to look|দেখা
 Abschiedsfest|farewell party|বিদায় অনুষ্ঠান
-unfreundlich|unfriendly|অবন্ধুসুলভ`;
+unfreundlich|unfriendly|অবন্ধুসুলভ
+Autofahrer|driver|গাড়িচালক
+Landstraße|country road|গ্রামের বড় রাস্তা
+Sauna|sauna|সাউনা
+Hm|hm|হুম
+Mathe|maths|গণিত
+Schublade|drawer|ড্রয়ার
+Schau,schauen,schaut|look|দেখো
+Kassenzettel|receipt|রসিদ
+fängt,fangen|catches; begins (with an)|শুরু হয় (an-সহ), ধরে
+Studio|studio|স্টুডিও
+zweites|second|দ্বিতীয়
+eröffnen|to open|চালু করা
+Backkurse|baking courses|বেকিং কোর্স
+anbieten|to offer|প্রস্তাব করা, দেওয়া
+dorthin|there, to that place|সেখানে
+Kundentoiletten|customer toilets|গ্রাহকদের টয়লেট
+Kinderspielecke|children’s play corner|শিশুদের খেলার কোণ
+Bettwäsche|bed linen|বিছানার চাদর ইত্যাদি
+Herrenmode|menswear|পুরুষদের পোশাক
+Sportkleidung|sportswear|খেলার পোশাক
+Damenmode|ladies’ wear|মহিলাদের পোশাক
+Kindermode|children’s wear|শিশুদের পোশাক
+Parfüm|perfume|সুগন্ধি
+Schreibwaren|stationery|লেখার সামগ্রী
+Untergeschoss|basement|মাটির নিচের তলা
+Haushaltsgeräte|household appliances|গৃহস্থালির যন্ত্রপাতি
+Reparaturservice|repair service|মেরামত সেবা
+Musikfest|music festival|সংগীত উৎসব
+Kochkurse|cooking courses|রান্নার কোর্স
+Anfänger|beginner|নতুন শিক্ষার্থী
+Ferienhäuser|holiday homes|ছুটির বাড়ি
+Freitagabend|Friday evening|শুক্রবার সন্ধ্যা
+Dienstagabend|Tuesday evening|মঙ্গলবার সন্ধ্যা
+Tanzkurs|dance course|নাচের কোর্স
+meiste,meisten|most|বেশির ভাগ
+hältst|hold, think (du)|ধরো, মনে করো
+Autowerkstatt|garage|গাড়ির গ্যারেজ
+angesehen|looked at|দেখা হয়েছে
+Bremsen|brakes|ব্রেক
+erneuert|renewed|নতুন করা
+nämlich|namely, you see|অর্থাৎ, আসলে
+vierhundertzwanzig|420|৪২০
+achtzehn|eighteen|আঠারো
+erreichbar|available, reachable|যোগাযোগযোগ্য
+Veranstaltungstipp|event tip|অনুষ্ঠানের খবর
+Hi|hi|হাই
+Sonnencreme|sun cream|সানস্ক্রিন
+informieren|to inform|জানানো
+herzlich,herzlichen|warm, sincere|আন্তরিক
+Schokoladenfabrik|chocolate factory|চকলেট কারখানা
+neunzehnhundertzwölf|1912|১৯১২
+Urgroßvater|great-grandfather|প্রপিতামহ
+Haube|cap, hood|মাথার ঢাকনা
+heben|to lift; aufheben: to keep|তোলা; aufheben: রেখে দেওয়া
+ewig|for ever, for ages|চিরকাল, বহুদিন
+größer,größere,größeres,größeren|bigger|আরও বড়
+größte,größten|biggest|সবচেয়ে বড়
+anderes|other, different|অন্য
+Moderator,Moderatorin|presenter|উপস্থাপক
+Hörer,Hörerinnen|listeners|শ্রোতা
+verbieten|to forbid|নিষেধ করা
+siebten|seventh|সপ্তম
+neunten|ninth|নবম
+froh|glad|খুশি
+miteinander|with each other|একে অপরের সঙ্গে
+umzugehen|to deal (with)|সামলাতে, ব্যবহার করতে
+Umgang|way of dealing with|ব্যবহার, আচরণ
+wegnimmt|takes away|কেড়ে নেয়
+nötig|necessary|দরকারি
+Erlaubnis|permission|অনুমতি
+Schulweg|way to school|স্কুলের পথ
+Sekretariat|office|দপ্তর
+gelöst|solved|সমাধান হয়েছে
+Konflikte|conflicts|দ্বন্দ্ব
+mitarbeiten|to take part, work on|অংশ নেওয়া
+geschafft|managed, done|পেরেছি
+überlegt|thought about|ভেবেছে
+überhaupt|at all|আদৌ
+starten|to start|শুরু করা
+Kraft|strength|শক্তি
+Kräfte|staff; forces|কর্মী; শক্তি
+aufgegeben|given up|হাল ছেড়েছে
+aufgeben|to give up|ছেড়ে দেওয়া
+egal|all the same, no matter|যাই হোক, কিছু যায় আসে না
+Marathon|marathon|ম্যারাথন
+eure|your (ihr)|তোমাদের
+abgeraten|advised against|না করতে বলেছে
+mitlaufen|to run too|সঙ্গে দৌড়ানো
+Leuten|people|মানুষদের
+Ersatzteile|spare parts|যন্ত্রাংশ
+Gründer|founder|প্রতিষ্ঠাতা
+Besucher|visitor|দর্শনার্থী
+Kleinstadt|small town|ছোট শহর
+Einwohner|inhabitant|বাসিন্দা
+gratis|free|বিনামূল্যে
+weiterhin|still, further on|এখনো, আগের মতোই
+Bürgermeisterin|mayor|মেয়র
+fortsetzen|to continue|চালিয়ে যাওয়া
+einsetzen|to use, put on|কাজে লাগানো
+beenden|to end|শেষ করা
+Horizont|horizon|দিগন্ত
+Tanzstudio|dance studio|নাচের স্টুডিও
+Rhythmus|rhythm|ছন্দ
+Salsa|salsa|সালসা
+Tango|tango|ট্যাঙ্গো
+Wanderfreunde|hiking friends|হাঁটার বন্ধুরা
+Touren|tours|ভ্রমণ
+Musikschule|music school|সংগীত বিদ্যালয়
+Computerhilfe|computer help|কম্পিউটার সহায়তা
+Nord|north|উত্তর
+Fotokurs|photo course|ছবি তোলার কোর্স
+Profi|professional|পেশাদার
+Nachhilfe|private tuition|প্রাইভেট পড়া
+Einzelunterricht|one-to-one lessons|একক পাঠ
+Gartenverein|garden club|বাগান সমিতি
+Kochstudio|cookery studio|রান্নার স্টুডিও
+Aroma|aroma|সুবাস
+asiatische|Asian|এশীয়
+Rentnerin|pensioner (woman)|অবসরপ্রাপ্ত নারী
+anbauen|to grow (plants)|চাষ করা
+Englischkenntnisse|knowledge of English|ইংরেজি জ্ঞান
+jährige|-year-old|বছর বয়সী
+Erleichterung|relief|স্বস্তি
+ausprobieren|to try out|চেষ্টা করে দেখা
+dringend|urgent, urgently|জরুরি
+Personal|staff|কর্মীবৃন্দ
+überleben|to survive|টিকে থাকা
+benötigen|to need|দরকার হওয়া
+Ausleihe|lending|ধার দেওয়া
+Medium|item, medium|মাধ্যম, সামগ্রী
+Lesecafé|reading café|পড়ার ক্যাফে
+überallhin|everywhere|সবখানে
+melden|to report|জানানো
+meldete|got in touch|যোগাযোগ করল
+Stadtbibliothek|city library|নগর গ্রন্থাগার
+Benutzung|use|ব্যবহার
+Lesesaal|reading room|পাঠকক্ষ
+hinkommen|to get there|সেখানে পৌঁছানো
+Samstagnachmittag|Saturday afternoon|শনিবার বিকেল
+Besuchszeit|visiting hours|দেখা করার সময়
+schlage|suggest (with vor)|প্রস্তাব করি (vor-সহ)
+besorge|(I) get, buy|জোগাড় করি
+Situation|situation|পরিস্থিতি
+Haustier|pet|পোষা প্রাণী
+gefüttert|fed|খাইয়েছি
+mithilft|helps too|সাহায্য করে
+fürs|for the|-এর জন্য
+Zuhören|listening|শোনা
+angenommen|accepted|গ্রহণ করেছে
+verlockend|tempting|লোভনীয়
+pendeln|to commute|যাতায়াত করা
+jetziger|present, current|বর্তমান
+regelmäßig,regelmäßige|regular, regularly|নিয়মিত
+Länge|length|দৈর্ঘ্য
+wirken|to have an effect|প্রভাব ফেলা
+Grünflächen|green areas|সবুজ জায়গা
+anzulegen|to lay out, create|তৈরি করতে
+erlassen|to pass (a law); to waive|জারি করা; মওকুফ করা
+Mitarbeiterinnen|employees (women)|নারী কর্মীরা
+Regelung|rule|নিয়ম
+Heimarbeit|working from home|বাড়ি থেকে কাজ
+künftig|in future|ভবিষ্যতে
+rechtzeitig|in good time|সময়মতো
+Personalabteilung|personnel department|কর্মী বিভাগ
+Lesung|reading (event)|পাঠ অনুষ্ঠান
+eintönig|monotonous|একঘেয়ে
+eingeschlafen|fallen asleep|ঘুমিয়ে পড়েছে
+einschlafen|to fall asleep|ঘুমিয়ে পড়া
+einzuschlafen|to fall asleep|ঘুমিয়ে পড়তে
+aufgetaut|warmed up, thawed|সহজ হয়েছে, গলেছে
+Erholung|rest, recovery|বিশ্রাম
+längere|longer|আরও লম্বা
+beschädigt|damaged|ক্ষতিগ্রস্ত
+worauf|on what|কীসের ওপর
+worin|in what|কীসের মধ্যে
+tauscht|exchanges|বদলায়
+behält|keeps|রেখে দেয়
+Vorlesen|reading aloud|জোরে পড়া
+anschließende|following|পরবর্তী
+Schlafforscherin|sleep researcher|ঘুম গবেষক
+ausgerechnet|of all things|এত কিছু থাকতে
+ursprünglich|originally|প্রথমে, মূলত
+Kinderärztin|paediatrician|শিশু চিকিৎসক
+ideal|ideal|আদর্শ
+Durchschnittswert|average value|গড় মান
+Mittelwert|average|গড়
+tagsüber|during the day|দিনের বেলা
+nachzuholen|to catch up on|পুষিয়ে নিতে
+begrenzt|limited|সীমিত
+Langstreckenflug|long-haul flight|দীর্ঘ বিমানযাত্রা
+problematisch|problematic|সমস্যাজনক
+Inhalt|content|বিষয়বস্তু
+gedanklich|in one’s mind|চিন্তায়
+beraten|to advise|পরামর্শ দেওয়া
+Unterrichtsbeginn|start of lessons|ক্লাস শুরু
+bedingt|caused by|কারণে
+ausgeschlafener|better rested|বেশি বিশ্রাম পাওয়া
+messbar|measurable|পরিমাপযোগ্য
+Busfahrplänen|bus timetables|বাসের সময়সূচি
+schadet|harms|ক্ষতি করে
+zwingt|forces|বাধ্য করে
+wach|awake|জাগ্রত
+Schlafmangel|lack of sleep|ঘুমের অভাব
+gelten|to apply, be valid|প্রযোজ্য হওয়া
+galt|was regarded|গণ্য হতো
+durcheinanderkommt|gets mixed up|এলোমেলো হয়
+Geräusch|noise|শব্দ
+meist|mostly|বেশির ভাগ সময়
+Ladenbesitzer|shop owner|দোকানের মালিক
+Stadtplanerin|town planner|নগর পরিকল্পনাবিদ
+knapp,knappes|close, narrow|অল্প ব্যবধানের
+Schuhgeschäft|shoe shop|জুতার দোকান
+Stadtrand|edge of town|শহরের প্রান্ত
+solche|such|এমন
+entstehen|to arise|তৈরি হওয়া
+jahrelang|for years|বছরের পর বছর
+geschah|happened|ঘটল
+dahin|then, there|তখন, সেখানে
+Kundschaft|customers|ক্রেতারা
+jedoch|however|তবে
+Händler|trader|ব্যবসায়ী
+Anwohner|resident|এলাকার বাসিন্দা
+Zuschriften|letters|চিঠিপত্র
+fürchten,fürchteten|to fear, feared|ভয় পাওয়া
+Ausnahmen|exceptions|ব্যতিক্রম
+ebenso|just as, likewise|তেমনি
+klingen|to sound|শোনানো
+kontrolliert|checks|পরীক্ষা করে
+Abstimmung|vote|ভোট
+geschaffen|created|তৈরি হয়েছে
+ändert|changes|বদলায়
+Geschäftsleute|business people|ব্যবসায়ীরা
+autofahrenden|driving, car-driving|গাড়ি চালানো
+zweifelhaft|doubtful|সন্দেহজনক
+zahlreich|in large numbers|বহু সংখ্যায়
+genauer|more exactly|আরও ঠিক করে
+achtzehnhundertsiebzehn|1817|১৮১৭
+Laufrad|balance bike|প্যাডেল ছাড়া সাইকেল
+Reaktion|reaction|প্রতিক্রিয়া
+bestaunte|marvelled at|অবাক হয়ে দেখল
+unbequem|uncomfortable|অস্বস্তিকর
+Gehwegen|pavements|ফুটপাত
+Durchbruch|breakthrough|বড় সাফল্য
+neunzehnten|nineteenth|উনিশতম
+Hinterrad|back wheel|পেছনের চাকা
+antreibt|drives|চালায়
+gefüllte|filled|ভরা
+Reifen,Luftreifen|tyre|টায়ার
+Mode|fashion|ফ্যাশন
+leisten|to afford|সামর্থ্য থাকা
+Verkehrsmittel|means of transport|যানবাহন
+Ölkrise|oil crisis|তেল সংকট
+Siebzigerjahren|seventies|সত্তরের দশক
+Umdenken|rethinking|নতুন করে ভাবা
+ausgebaut|extended|বাড়ানো হয়েছে
+Räder|bikes, wheels|সাইকেল, চাকা
+Elektromotor,Elektromotoren|electric motor|বৈদ্যুতিক মোটর
+Strecken|distances, routes|পথ
+Optimismus|optimism|আশাবাদ
+Foyer|foyer|প্রবেশকক্ষ
+behandelt|deals with; treated|আলোচনা করে; চিকিৎসা করে
+Einfluss|influence|প্রভাব
+Verkaufserfolg|sales success|বিক্রির সাফল্য
+völlig|completely|সম্পূর্ণ
+unbekannt|unknown|অজানা
+Zeichen|sign|চিহ্ন
+Unabhängigkeit|independence|স্বাধীনতা
+Ärmere|poorer people|গরিব মানুষ
+Sportgerät|sports equipment|খেলার সরঞ্জাম
+Luxus|luxury|বিলাসিতা
+Redner|speaker|বক্তা
+hohen|high|উঁচু, বেশি
+voran|forward, ahead|সামনে
+Methode|method|পদ্ধতি
+Büroalltag|office routine|অফিসের দৈনন্দিন জীবন
+Orchester|orchestra|অর্কেস্ট্রা
+aushelfen|to help out|সাহায্য করা
+Proben|rehearsals|মহড়া
+Disziplin|discipline|শৃঙ্খলা
+irrt|is mistaken|ভুল করে
+Gitarrenunterricht|guitar lessons|গিটার শেখানো
+älteste|oldest|সবচেয়ে বয়স্ক
+Schlagzeug|drums|ড্রাম
+daraus|out of it|তা থেকে
+besagt|says, means|বলে, বোঝায়
+Hersteller|manufacturer|প্রস্তুতকারক
+garantiert|guarantees|নিশ্চয়তা দেয়
+Millionen|millions|লাখ লাখ, মিলিয়ন
+privaten|private|ব্যক্তিগত
+Vortag|day before|আগের দিন
+betrifft|concerns|সম্পর্কিত
+Angabe|statement, information|তথ্য
+genießbar|edible|খাওয়ার যোগ্য
+finanziell|financially|আর্থিকভাবে
+Einkaufszettel|shopping list|বাজারের তালিকা
+Experten|experts|বিশেষজ্ঞ
+betreut|looked after|দেখাশোনা করা
+Sauberkeit|cleanliness|পরিচ্ছন্নতা
+achten|to pay attention|খেয়াল রাখা
+einwandfrei|perfectly good|নিখুঁত
+unverkaufte|unsold|অবিক্রীত
+Lücke|gap|ফাঁক
+Werbeagentur|advertising agency|বিজ্ঞাপন সংস্থা
+Agentur|agency|সংস্থা
+Viertagewoche|four-day week|চার দিনের কর্মসপ্তাহ
+einführte|introduced|চালু করল
+eingeführt|introduced|চালু হয়েছে
+Skepsis|scepticism|সন্দেহ
+kürzerer|shorter|আরও কম
+Geschäftsführerin|managing director|প্রধান পরিচালক
+gründlich|thoroughly|ভালোভাবে
+umgestellt|rearranged|নতুন করে সাজানো
+tabu|off limits|নিষিদ্ধ
+Bilanz|result, balance|ফলাফল
+überwiegend|mainly|প্রধানত
+Krankheitstage|sick days|অসুস্থতার দিন
+Dutzende|dozens|ডজন ডজন
+verschweigt|keeps quiet about|গোপন করে
+Schattenseiten|downsides|খারাপ দিক
+Tempo|pace|গতি
+Kaffeeküche|office kitchen|অফিসের কফিঘর
+Wirtschaftsforscher|economic researcher|অর্থনীতি গবেষক
+Einzelhandel|retail|খুচরা ব্যবসা
+verdichten|to compress|ঘন করা, চাপানো
+Beweis|proof|প্রমাণ
+zeitweise|at times|কিছু সময়
+negative|negative|নেতিবাচক
+nennt|names|উল্লেখ করে
+persönlicher|personal|ব্যক্তিগত
+sinkender|falling|কমতে থাকা
+manchen|some|কিছু
+bräuchte|would need|দরকার হতো
+Pflegekräfte|care workers|সেবাকর্মী
+Einheimische|locals|স্থানীয় মানুষ
+verdrängt|pushed out|সরিয়ে দেওয়া
+Flugreisen|air travel|বিমানভ্রমণ
+Erlebnisse|experiences|অভিজ্ঞতা
+Luxushotels|luxury hotels|বিলাসবহুল হোটেল
+Souvenirladen|souvenir shop|স্মারকের দোকান
+schimpfen|to complain, scold|অভিযোগ করা, বকা
+indirekt|indirectly|পরোক্ষভাবে
+Taxifahrt|taxi ride|ট্যাক্সি ভ্রমণ
+Brunnen|fountain, well|ফোয়ারা, কুয়া
+drehen|to turn|ঘোরা
+irgendjemand|anybody|কেউ একজন
+Region|region|অঞ্চল
+Wiederholung|repetition|পুনরাবৃত্তি
+Rücktritt|withdrawal|সরে দাঁড়ানো
+Täuschung|cheating, deception|প্রতারণা
+Benotung|marking|নম্বর দেওয়া
+Einsicht|inspection; insight|দেখার সুযোগ; উপলব্ধি
+Paragraf|paragraph, section|ধারা
+gesundheitlichen|health-related|স্বাস্থ্যগত
+dies|this|এটি
+Werktagen|working days|কর্মদিবস
+ärztliches|medical|ডাক্তারি
+Attest|doctor’s note|সনদ
+vorzulegen|to present|দেখাতে, জমা দিতে
+Hilfsmittel|aid|সহায়ক উপকরণ
+Mitführen|carrying with you|সঙ্গে রাখা
+Mobiltelefons|mobile phone|মোবাইল ফোন
+gewertet|counted as|গণ্য করা
+Bekanntgabe|announcement|ঘোষণা
+Ergebnisses|result|ফলাফল
+bewertete|marked|মূল্যায়িত
+Prüfungsamt|examinations office|পরীক্ষা দপ্তর
+angefertigt|made|তৈরি করা
+Fazit|conclusion|উপসংহার
+Radreise|cycling tour|সাইকেল ভ্রমণ
+näher|closer|আরও কাছে
+eingehen|to go into|বিস্তারিত বলা
+Nachtzug|night train|রাতের ট্রেন
+ausgebucht|fully booked|সব বুক হয়ে যাওয়া
+Planung|planning|পরিকল্পনা
+erfordert|requires|দরকার হয়
+Aufmerksamkeit|attention|মনোযোগ
+austauschen|to exchange|বিনিময় করা
+Tierarten|animal species|প্রাণীর প্রজাতি
+wilde|wild|বন্য
+Käfige|cages|খাঁচা
+nachvollziehen|to understand|বুঝতে পারা
+Gehege|enclosure|ঘেরা জায়গা
+uneinig|in disagreement|একমত নয়`;
