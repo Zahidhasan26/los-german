@@ -5,7 +5,9 @@ let low = {}, index = null, indexP = null; const packs = new Map(); const el = n
 el.preservesPitch = true;
 const base = new URL('../audio/', import.meta.url);
 export function loadIndex() { return indexP ||= fetch(new URL('index.json', base)).then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { low = {}; for (const k in j.de) if (k.length > 1 && !k.includes(' ')) low[k.replace(/[.!?]$/, '').toLowerCase()] ??= j.de[k]; return (index = j); }).catch(() => { indexP = null; index = null; }); }
-const pack = f => { if (!packs.has(f)) packs.set(f, fetch(new URL(f, base)).then(r => { if (!r.ok) throw new Error(f); return r.blob(); }).catch(e => { packs.delete(f); throw e; })); return packs.get(f); };
+// The version in the address makes sure a changed file is never played from an old saved copy.
+export const packUrl = f => { const u = new URL(f, base), v = index && index.ver && index.ver[index.files.indexOf(f)]; if (v && 'serviceWorker' in navigator && navigator.serviceWorker.controller) u.search = 'v=' + v; return u; };
+const pack = f => { if (!packs.has(f)) packs.set(f, fetch(packUrl(f)).then(r => { if (!r.ok) throw new Error(f); return r.blob(); }).catch(e => { packs.delete(f); throw e; })); return packs.get(f); };
 export const packFiles = async () => { await loadIndex(); return index ? index.files : []; };
 const clip = (lang, text) => index && (index[lang][text] || (lang === 'de' && low[text.toLowerCase()])); // a single word is found in any spelling of its first letter
 export const byPerson = text => !!(clip('de', text) || [])[3]; // recorded by a real speaker, not a computer voice
